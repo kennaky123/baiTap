@@ -77,3 +77,4 @@ const totalPayroll: number = employees.reduce(
 );
 
 console.log(`Tổng quỹ lương: ${totalPayroll.toLocaleString("en-US")} VNĐ`);
+

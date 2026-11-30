@@ -3,3 +3,4 @@ export type Student = {
   age: number;
   className: string;
 };
+
